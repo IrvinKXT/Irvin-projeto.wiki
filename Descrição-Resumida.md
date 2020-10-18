@@ -1,0 +1,1 @@
+Este projeto será sobre um aplicativo de venda (e entrega) de tapetes para seus compradores.

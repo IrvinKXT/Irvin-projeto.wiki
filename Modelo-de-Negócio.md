@@ -1,0 +1,1 @@
+![](file:///C:/Users/Usu%C3%A1rio/Documents/IRVIN/IRVIN/Projeto%20de%20software/Modelo%20de%20Neg%C3%B3cio.png)

@@ -1,1 +1,1 @@
-![](https://www.google.com.br/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F45%2FA_small_cup_of_coffee.JPG&imgrefurl=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FCaf%25C3%25A9&tbnid=5Qtu67lQssuBeM&vet=12ahUKEwj_qLff7L7sAhWRBrkGHU_XAJAQMygAegUIARDMAQ..i&docid=_3Y-3YRXCgpO9M&w=1600&h=1200&q=cafe&ved=2ahUKEwj_qLff7L7sAhWRBrkGHU_XAJAQMygAegUIARDMAQ)
+![Modelo de Negócio](https://user-images.githubusercontent.com/72579654/96377657-60e23400-115d-11eb-8d2d-35fb8a2bbde3.png)

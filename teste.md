@@ -1,0 +1,1 @@
+![Especificação de Cenário de Caso de Uso   Comprar Tapete](https://user-images.githubusercontent.com/72579654/96387758-e6c0a800-117a-11eb-8d56-d13af18379f6.png)

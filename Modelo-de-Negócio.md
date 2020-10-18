@@ -1,1 +1,1 @@
-![](file:///C:/Users/Usu%C3%A1rio/Documents/IRVIN/IRVIN/Projeto%20de%20software/Modelo%20de%20Neg%C3%B3cio.png)
+![](https://www.google.com.br/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F45%2FA_small_cup_of_coffee.JPG&imgrefurl=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FCaf%25C3%25A9&tbnid=5Qtu67lQssuBeM&vet=12ahUKEwj_qLff7L7sAhWRBrkGHU_XAJAQMygAegUIARDMAQ..i&docid=_3Y-3YRXCgpO9M&w=1600&h=1200&q=cafe&ved=2ahUKEwj_qLff7L7sAhWRBrkGHU_XAJAQMygAegUIARDMAQ)

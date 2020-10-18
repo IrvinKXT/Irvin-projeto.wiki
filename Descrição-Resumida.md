@@ -1,1 +1,1 @@
-Este projeto será sobre um aplicativo de venda (e entrega) de tapetes para seus compradores.
+Este projeto será sobre um aplicativo de venda (e entrega) de tapetes para seus compradores. O cliente acessa a plataforma escolhe o tapete que quer comprar, depois de criar uma conta ele fará a compra e realizará o pagamento. O vendedor então aceita a compra, recebe o pagamento e envia o produto para a entregadora que, por sua vez, encaminha o tapete para o cliente.

@@ -1,7 +1,7 @@
-Sumário: Cliente usa o sistema para fazer a compra de tapete(s).
-Ator: Cliente.
-Complexidade: Alta.
-Pré-Condições: Cliente acessa o sistema para buscar o produto desejado.
+Sumário: Cliente usa o sistema para fazer a compra de tapete(s). 
+Ator: Cliente. 
+Complexidade: Alta. 
+Pré-Condições: Cliente acessa o sistema para buscar o produto desejado. 
 
 Fluxo Principal
 1. Cliente digita, na barra de pesquisa, o tapete que deseja comprar
@@ -33,6 +33,6 @@ Fluxo alternativo (11): Erro no pagamento
 a. Sistema informa que houve um erro no pagamento
 b. Retorna para o passo 10
 
-Pós-Condições: Cliente recebe recibo de sua compra e aguarda as mudanças de status de seu pedido e sua entrega.
-Pontos de inclusão: não há.
-Pontos de extensão: não há.
+Pós-Condições: Cliente recebe recibo de sua compra e aguarda as mudanças de status de seu pedido e sua entrega. 
+Pontos de inclusão: não há. 
+Pontos de extensão: não há. 

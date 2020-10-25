@@ -1,7 +1,7 @@
-Sumário: Cliente usa o sistema para fazer a compra de tapete(s)
-Ator: Cliente
-Complexidade: Alta
-Pré-Condições: Cliente acessa o sistema para buscar o produto desejado
+Sumário: Cliente usa o sistema para fazer a compra de tapete(s).
+Ator: Cliente.
+Complexidade: Alta.
+Pré-Condições: Cliente acessa o sistema para buscar o produto desejado.
 
 Fluxo Principal
 1. Cliente digita, na barra de pesquisa, o tapete que deseja comprar

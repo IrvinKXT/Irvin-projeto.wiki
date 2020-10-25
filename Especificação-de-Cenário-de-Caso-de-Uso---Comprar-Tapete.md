@@ -32,3 +32,7 @@ b. Retorna para o passo 7
 Fluxo alternativo (11): Erro no pagamento
 a. Sistema informa que houve um erro no pagamento
 b. Retorna para o passo 10
+
+Pós-Condições: Cliente recebe recibo de sua compra e aguarda as mudanças de status de seu pedido e sua entrega
+Pontos de inclusão: não há
+Pontos de extensão: não há

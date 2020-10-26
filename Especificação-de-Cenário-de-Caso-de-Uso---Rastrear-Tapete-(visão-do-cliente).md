@@ -1,4 +1,4 @@
-Sumário: Cliente usa código para rastrear pedido. 
+Sumário: Cliente usa código para rastrear produto. 
 Atores: Cliente, entregadora(agente externo). 
 Complexidade: Baixa. 
 Pré-Condições: Cliente acessa a parte de rastreamento de produto. 

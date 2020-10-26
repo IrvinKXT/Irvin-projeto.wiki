@@ -4,11 +4,13 @@ Complexidade: Baixa
 Pré-Condições: Vendedor é notificado de uma compra que aguarda sua aprovação
 
 Fluxo Principal
-1. Vendedor recebe uma notificação do sistema avisando-lhe de uma compra
-2. Vendedor aprova a compra
-3. Sistema atualiza o status do pedido para "aguardando separação e despache do produto para a entregadora"
+1. Vendedor recebe uma notificação do sistema avisando-lhe de uma compra e clica nela
+2. Sistema o leva para o status do pedido
+3. Vendedor clica em aprovar compra
+4. Sistema atualiza o status do pedido para "aguardando separação e despache do produto para a entregadora"
+5. Sistema notifica cliente da aprovação da compra e do novo status do pedido
 
-Fluxo alternativo (3): Vendedor não aprova compra
+Fluxo alternativo (4): Vendedor não aprova compra
 a. Sistema informa cliente que sua compra não foi aprovada
 b. Sistema reembolsa cliente
 

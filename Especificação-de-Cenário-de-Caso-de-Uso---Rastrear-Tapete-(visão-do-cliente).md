@@ -1,7 +1,7 @@
-Sumário: Cliente usa código para rastrear pedido
-Atores: Cliente, entregadora(agente externo)
-Complexidade: Baixa
-Pré-Condições: Cliente acessa a parte de rastreamento de produto
+Sumário: Cliente usa código para rastrear pedido. 
+Atores: Cliente, entregadora(agente externo). 
+Complexidade: Baixa. 
+Pré-Condições: Cliente acessa a parte de rastreamento de produto. 
 
 Fluxo Principal
 1. Cliente clica para ir ao rastreamento de pedido

@@ -4,7 +4,7 @@ Complexidade: Baixa.
 Pré-Condições: Vendedor inicia atualização de status do pedido
 
 Fluxo principal
-1. Vendedor pede para o sistema o encaminhar para o status do determinado produto
+1. Vendedor pede para o sistema o encaminhar para o status do determinado pedido
 2. Sistema o encaminha para o status do pedido
 3. Vendedor clica para atualizar
 4. Sistema libera os campos para atualização

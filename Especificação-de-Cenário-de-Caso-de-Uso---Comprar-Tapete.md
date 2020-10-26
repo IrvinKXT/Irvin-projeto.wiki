@@ -9,7 +9,7 @@ Fluxo Principal
 3. Cliente escolhe o(s) tapete(s) que deseja e clica em "incluir no carrinho"
 4. Sistema adiciona cada produto selecionado pelo cliente ao carrinho
 5. Cliente clica em "comprar"
-6. Sistema pede informações do cliente (Nome, Sexo, e-mail, telefone, endereço, CPF
+6. Sistema pede informações do cliente (Nome, Sexo, e-mail, telefone, endereço, CPF)
 7. Cliente preenche as lacunas com as informações requisitadas
 8. Sistema avalia, aprova as informações recolhidas e as armazena junto com as informações dos produtos pedidos
 9. Sistema pede para cliente escolher um método de pagamento (Débito, Crédito) e realizá-lo

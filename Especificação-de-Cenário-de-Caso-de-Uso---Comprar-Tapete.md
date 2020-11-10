@@ -6,6 +6,7 @@ Complexidade: Alta.
 Pré-Condições: Cliente acessa o sistema para buscar o produto desejado. 
 
 
+
 Fluxo Principal
 1. Cliente digita, na barra de pesquisa, o tapete que deseja comprar
 2. Sistema retorna todos os tapetes que atendem ao que foi pesquisado
@@ -23,11 +24,13 @@ Fluxo Principal
 14. Sistema reconhece que foi feito o pagamento e retorna o recibo da compra para o cliente
 15. Sistema atualiza status do pedido para aguardando aprovação do vendedor e envia-lhe uma notificação da compra
 
+
 Fluxo alternativo (2): Não há produtos relacionados ao que foi pesquisado
 
 a. Sistema informa que não nenhum produto que bate com que foi digitado pelo cliente na pesquisa
 
 b. Retorna para o passo 1
+
 
 Fluxo alternativo (4): Não há estoque daquele produto para ser adicionado ao carrinho
 
@@ -35,17 +38,20 @@ a. Sistema informa ao cliente que não há estoque daquele produto
 
 b. Retorna ao passo 3
 
+
 Fluxo alternativo (10): Uma ou mais informações recolhidas são inválidas ou estão em branco
 
 a. Sistema informa cliente que há espaços preenchidos de forma inválida e os destaca
 
 b. Retorna para o passo 9
 
+
 Fluxo alternativo (14): Erro no pagamento
 
 a. Sistema informa que houve um erro no pagamento
 
 b. Retorna para o passo 13
+
 
 Pós-Condições: Cliente recebe recibo de sua compra e aguarda as mudanças de status de seu pedido e sua entrega. 
 

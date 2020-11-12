@@ -10,9 +10,9 @@ Pré-Condições: Cliente acessa o sistema para buscar o produto desejado.
 Fluxo Principal
 1. Cliente busca o(s) tapete(s) que deseja por meio da barra de pesquisa e/ou os filtros disponíveis
 2. Sistema retorna todos os tapetes que atendem ao que foi buscado
-3. Cliente escolhe o(s) tapete(s) que deseja clicando em "incluir no carrinho"
+3. Cliente escolhe o(s) tapete(s) que deseja clicando em "+ carrinho"
 4. Sistema adiciona cada produto selecionado pelo cliente ao carrinho
-5. Cliente clica em "visualizar carrinho"
+5. Cliente clica em "carrinho" para visualizar o carrinho com os produtos adicionados
 6. Sistema mostra todos os produtos armazenados no carrinho
 7. Cliente clica em "confirmar compra"
 8. Sistema pede informações do cliente (Nome, Sexo, e-mail, telefone, endereço, CPF)

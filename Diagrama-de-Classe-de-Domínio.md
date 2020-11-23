@@ -8,4 +8,6 @@ Pedido: É realizado pelo cliente para comprar um ou mais produtos (tapetes) e g
 
 Tapete: É o único produto que se vende na plataforma mas possuis diversos tipos e marcas, possui sua descrição, tem uma imagem para demonstrá-lo, possui nome e também um código seu, também tem uma quantia em estoque e é vendido pelo vendedor para o cliente em diversas quantidades através de um pedido
 
-![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/72579654/98628828-3451b000-22f6-11eb-9c5e-9ee708635f42.png)
+Rastreamento: Se relaciona com pedido permitindo rastrear a localização de um pedido durante seu processo de entrega
+
+![Diagrama de Classe de Domínio](https://user-images.githubusercontent.com/72579654/99945351-3f272e80-2d53-11eb-984d-6c7463070a25.png)

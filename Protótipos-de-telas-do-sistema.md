@@ -1,3 +1,7 @@
+PROTÓTIPOS DE TELAS DO CASO DE USO "COMPRAR TAPETE"
+
+----------------------------------------------------------------------------------------------------------------------------
+
 Tela inicial
 ![20201112_023509](https://user-images.githubusercontent.com/72579654/98900744-2dab7000-2491-11eb-9dac-423e59cbd8bc.jpg)
 

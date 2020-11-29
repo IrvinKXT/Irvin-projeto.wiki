@@ -14,7 +14,7 @@ Fluxo Principal
 4. Sistema adiciona cada produto selecionado pelo cliente ao carrinho
 5. Cliente clica em "carrinho" para visualizar o carrinho com os produtos adicionados
 6. Sistema mostra todos os produtos armazenados no carrinho
-7. Cliente clica em "confirmar compra"
+7. Cliente clica em "confirmar compra" para fazer o pedido
 8. Sistema pede informações do cliente (Nome, Sexo, e-mail, telefone, endereço, CPF)
 9. Cliente preenche as lacunas com as informações requisitadas
 10. Sistema avalia as informações recolhidas

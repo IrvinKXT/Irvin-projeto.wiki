@@ -21,10 +21,10 @@ Fluxo Principal
 11. Sistema armazena as informações recolhidas
 12. Sistema pede para cliente escolher um método de pagamento (Débito, Crédito)
 13. Cliente escolhe um método de pagamento
-14. Sistema pede para cliente preencher os dados do método de pagamento escolhido (número do cartão, senha)
+14. Sistema armazena o método de pagamento escolhido e pede para cliente preencher os dados do método de pagamento escolhido (número do cartão, senha)
 15. Cliente preenche os dados requisitados
 16. Sistema avalia as informações recolhidas
-17. Sistema usa os dados recolhidos do método de pagamento para de fato cobrar o cliente e, assim, efetuar o pagamento
+17. Sistema usa os dados recolhidos do método de pagamento para de fato cobrar o cliente por meio do banco do cartão informado e, assim, efetuar o pagamento
 18. Sistema reconhece que foi feito o pagamento e retorna o recibo da compra para o cliente
 19. Sistema atualiza status do pedido para aguardando aprovação do vendedor e envia-lhe uma notificação da compra
 

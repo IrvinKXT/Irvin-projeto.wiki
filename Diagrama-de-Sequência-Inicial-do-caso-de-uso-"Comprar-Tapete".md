@@ -1,1 +1,1 @@
-![Diagrama de Sequência Inicial do caso de uso Comprar Tapete SERA](https://user-images.githubusercontent.com/72579654/100335648-fc17c600-2fb3-11eb-94a7-a5b7567b48f0.png)
+![Diagrama de Sequência Inicial do caso de uso Comprar Tapete SERA](https://user-images.githubusercontent.com/72579654/100558012-379fe200-328b-11eb-8d39-e22bb1209b37.png)

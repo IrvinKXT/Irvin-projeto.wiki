@@ -22,5 +22,3 @@ Tela de preenchimento de informações do cartão e confirmação
 
 Tela após pagamento ser confirmado
 ![20201112_023740](https://user-images.githubusercontent.com/72579654/98901090-e1146480-2491-11eb-9524-f7b24e222a10.jpg)
-
-[Protótipos de telas do sistema.pptx](https://github.com/IrvinKXT/Irvin-projeto/files/5528562/Prototipos.de.telas.do.sistema.pptx)

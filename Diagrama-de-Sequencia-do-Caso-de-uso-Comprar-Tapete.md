@@ -1,6 +1,6 @@
 Diagrama de Sequencia do caso de uso Comprar Tapete: 
 
-![Diagrama de Sequencia do Caso de uso Comprar Tapete SERA](https://user-images.githubusercontent.com/72579654/100562492-ad5f7a00-329a-11eb-95c9-be373c4f8abe.png)
+![Diagrama de Sequencia do Caso de uso Comprar Tapete SERA](https://user-images.githubusercontent.com/72579654/100562539-ccf6a280-329a-11eb-970c-cbad93b7b290.png)
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Diagrama de classes de projeto do caso de uso Comprar Tapete:

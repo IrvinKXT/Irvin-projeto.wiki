@@ -12,7 +12,7 @@ Tela de visualização do carrinho
 ![20201112_023601](https://user-images.githubusercontent.com/72579654/98900829-5af81e00-2491-11eb-80ad-3b15c331c53a.jpg)
 
 Tela de preenchimento de informações após cliente confirmar compra
-![20201112_023624](https://user-images.githubusercontent.com/72579654/98900897-7cf1a080-2491-11eb-8da8-8ed90ee0eb39.jpg)
+![INF NECESSARIAS](https://user-images.githubusercontent.com/72579654/100563518-5313e880-329d-11eb-9e7b-833024997ce8.jpg)
 
 Tela de seleção do método de pagamento
 ![20201112_023646](https://user-images.githubusercontent.com/72579654/98900995-b1fdf300-2491-11eb-872f-e4d295f5f542.jpg)

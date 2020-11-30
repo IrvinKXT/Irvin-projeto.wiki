@@ -5,4 +5,4 @@ Diagrama de Sequencia do caso de uso Comprar Tapete:
 
 Diagrama de classes de projeto do caso de uso Comprar Tapete:
 
-![Diagrama de classes de projeto](https://user-images.githubusercontent.com/72579654/100335011-3d5ba600-2fb3-11eb-9469-0c158950d417.png)
+![Diagrama de classes de projeto](https://user-images.githubusercontent.com/72579654/100562365-4b067980-329a-11eb-9a45-91319a14ffe4.png)
